@@ -15,6 +15,8 @@ Explain how users can push the failed tests to the defect tracking system, if li
 
 Test Execution order
 
+<pre-wrap>
+
 OneTimeSetUp from SetUpFixture (once per assembly)
      OneTimeSetUp from TestFixture (once per test class class)
           SetUp (before each test of the class)
@@ -30,3 +32,4 @@ OneTimeSetUp from SetUpFixture (once per assembly)
      OneTimeTearDown from TestFixture
 OneTimeTearDown from SetUpFixture (once per assembly)
 
+</pre-wrap>
