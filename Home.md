@@ -13,8 +13,7 @@ Mandatory fields on tests
 
 Explain how users can push the failed tests to the defect tracking system, if linked to TestRail review the results  and select which test cases failures to push to the defect tracking system.
 
-Test Execution order
-
+**Test Execution order**
 <pre>
 
 OneTimeSetUp from SetUpFixture (once per assembly)
