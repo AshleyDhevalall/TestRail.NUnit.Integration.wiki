@@ -1,7 +1,17 @@
 **Introduction**
 
-This project enables you to add the results of tests executed in NUnit to TestRail. If you are new to this topic, you should check out the [NUnit documentation](https://github.com/nunit/docs/wiki/NUnit-Documentation). The project makes use of the TestRail api to add results. 
+The goal of this project is to provide automation capabilities to functional testing using NUnit as the testing framework. This project enables you to add the results of tests executed in NUnit to TestRail.
 
+How to use the project
+It is assumed that each of your test classes map to a single TestRail project and test suite. Therefore the parameters for the 
+
+```
+function test() {
+  console.log("notice the blank line before this function?");
+}
+```
+
+Defining
 
 
 App.config fields which need to be populated
