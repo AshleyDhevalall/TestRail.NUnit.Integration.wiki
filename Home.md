@@ -56,3 +56,7 @@ public void GoogleTest()
 * Open the project in TestRail and view the test runs. 
 * A new test run will be created using the format (Test run - yyyy-MM-dd HH:mm)
 * The results were updated by executing the NUnit tests.
+
+## Authors
+
+* **Ashley Dhevalall** - *Initial work* - [Ashley Dhevalall](https://github.com/AshleyDhevalall)
