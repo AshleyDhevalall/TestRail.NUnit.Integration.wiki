@@ -2,6 +2,11 @@
 
 The goal of this project is to provide automation capabilities to functional testing using [NUnit](https://nunit.org/) as the testing framework. This project enables you to add the results of tests executed in NUnit to [TestRail](https://www.gurock.com/testrail). If you aren't using TestRail as your Test Case Management tool, this article will not be beneficial.
 
+### Prerequisites
+TestRail server
+Visual Studio
+NUnit 2.6 and above
+
 ## How to use the project
 * The project requires a TestRail account to perform Rest api operations. Update the TestRail server details in the app.config file.  
 
