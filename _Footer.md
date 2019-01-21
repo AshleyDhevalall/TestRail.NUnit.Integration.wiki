@@ -1,1 +1,0 @@
-[Ashley Dhevalall](https://github.com/AshleyDhevalall)
