@@ -59,4 +59,4 @@ public void GoogleTest()
 
 ## Authors
 
-* **Ashley Dhevalall** - *Initial work* - [Ashley Dhevalall](https://github.com/AshleyDhevalall)
+* **Ashley Dhevalall** - *Initial work*
