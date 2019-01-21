@@ -1,9 +1,9 @@
-**Introduction**
+# **TestRail NUnit Integration**
 
-The goal of this project is to provide automation capabilities to functional testing using NUnit as the testing framework. This project enables you to add the results of tests executed in NUnit to TestRail.
+The goal of this project is to provide automation capabilities to functional testing using NUnit as the testing framework. This project enables you to add the results of tests executed in NUnit to TestRail. If you aren't using TestRail as your Test Case Management tool, this article will not be beneficial.
 
-**How to use the project**  
-The project requires a TestRail account to perform Rest api operations. Update the TestRail server details in the app.config file.  
+## How to use the project
+* The project requires a TestRail account to perform Rest api operations. Update the TestRail server details in the app.config file.  
 
 
 ```
@@ -14,64 +14,40 @@ The project requires a TestRail account to perform Rest api operations. Update t
   </appSettings>
 ```
 
-It is assumed that each of your test classes map to a single TestRail project and test suite.  
+#### It is assumed that each of your test classes map to a single TestRail project and test suite.  
 
-Include a reference to the project.
-
-Inherit from the TestBase class in each of your test classes.
+* Include a reference to the project.
+* Inherit from the TestBase class in each of your test classes.
  
-
 ```
-public class Hooks : TestBase
+public class MyTests : TestBase
 {
   ...
 }
 ```
 
-In your test class include the testrail project id and the suite id as properties to the class.
+* In your test class include the TestRail project id and the suite id as properties to the class.
 
 ```
 [Property("suiteid", "your suite id here")]
 [Property("projectid", "your project id here")]
-public class Tests_1 : Hooks
+public class MyTests : TestBase
 {
   ...
 }
 ```
 
+* Include the TestRail case id as an property to the test method. The steps contained in the test method should map to the test steps in the TestRail test case.
 
+```
+[Test, Property("caseid", "your case id here")]
+public void GoogleTest()
+{
+  ..
+}
+```
 
-
-Defining
-
-
-App.config fields which need to be populated
-
-Mandatory fields on tests
-
-Explain how users can push the failed tests to the defect tracking system, if linked to TestRail
-
-App.config fields which need to be populated
-Mandatory fields on tests
-
-Explain how users can push the failed tests to the defect tracking system, if linked to TestRail review the results  and select which test cases failures to push to the defect tracking system.
-
-**Test Execution order**
-<pre>
-
-OneTimeSetUp from SetUpFixture (once per assembly)
-     OneTimeSetUp from TestFixture (once per test class class)
-          SetUp (before each test of the class)
-               Test1
-          TearDown (after each test of the class)
-          SetUp
-               Test2
-          TearDown
-...
-     OneTimeTearDown from TestFixture (once per test class)
-     OneTimeSetUp from TestFixture
-...
-     OneTimeTearDown from TestFixture
-OneTimeTearDown from SetUpFixture (once per assembly)
-
-</pre>
+* Run the tests in your test class. 
+* Open the project in TestRail and view the test runs. 
+* A new test run will be created using the format (Test run - yyyy-MM-dd HH:mm)
+* The results were updated by executing the NUnit tests.
